@@ -5,7 +5,7 @@
 git clone https://github.com/alibaba/tair.git
 
 # 安装必要依赖
-sudo yum install -y cmake openssl-devel libcurl-devel
+sudo yum install -y openssl-devel libcurl-devel
 
 # 编译依赖
 ./bootstrap.sh
