@@ -197,3 +197,9 @@ TAIR> get key
 get failed: data not exists.
 ```
 
+停止服务：
+
+```shell
+root@qianyi-centos7 tair_bin $ ./tair.sh stop_ds
+root@qianyi-centos7 tair_bin $ ./tair.sh stop_cs
+```
